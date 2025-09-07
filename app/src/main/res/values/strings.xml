@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Assignment1</string>
+    <string name="text1">Prasant Shatasahnker</string>
+
+    <string-array name="data">
+        <item>Bca</item>
+        <item>BHM</item>
+        <item>BBS</item>
+        <item>BIT</item>
+        <item>BIM</item>
+    </string-array>
+</resources>
